@@ -12,7 +12,7 @@ and *proving* the result is complete, is the core of data-quality and reconcilia
 
 ## Results (real data)
 
-- **Scope:** 3 departments (DfT, HMRC, Cabinet Office), 36 files, 52,702 rows, January 2025 to August 2026
+- **Scope:** 3 departments (DfT, HMRC, Cabinet Office), 36 files, 52,703 rows, January 2025 to August 2026
 - **Reconciliation:** all 36 files reconciled (rows read = rows loaded + rejected, and control totals match)
 - **Flag rate:** 2.31% of rows (1,216) carry a high or medium flag. These are review candidates, not confirmed errors
 - **Hand check:** a 15-row sample traced to the raw files. 8 real issues (all 7 exact duplicates and the zero-amount row), 2 false alarms, 5 unresolved. Probable-duplicate flags were the noisiest rule.
