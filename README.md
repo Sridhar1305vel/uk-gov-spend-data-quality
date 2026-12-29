@@ -23,7 +23,7 @@ and *proving* the result is complete, is the core of data-quality and reconcilia
 
 More: [docs/CASE_STUDY.md](docs/CASE_STUDY.md) | [docs/quality_report.md](docs/quality_report.md) | `UK_Gov_Spend_Quality.pbix`
 
-The code and its 15 unit tests also pass on a small synthetic fixture (used for testing only).
+The code and its 21 unit tests also pass on a small synthetic fixture (used for testing only).
 
 ## Quick start (Docker)
 
